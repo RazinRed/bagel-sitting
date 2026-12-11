@@ -101,7 +101,7 @@ Density is calm and one-handed: one current step, its photo, one poster-size qua
 
 **Key Characteristics:**
 - Strawberry-milk ground, white memo sheets, plum ink, raspberry for anything the sitter must act on or read exactly.
-- One rounded face for everything, including the kettle's 功能 / 取消 label.
+- One rounded face for everything.
 - Die-cut stickers (circle, heart, star, flower) in pink, butter, mint, sky and lilac mark done-state and nothing else.
 - A real night mode for a dim flat: deep rose, low glare, photos slightly dimmed.
 
@@ -141,18 +141,18 @@ Night mode is currently switched off: the page carries `data-theme="light"` on `
 - **Display** (900, 1.95rem, 1.15): the page title.
 - **Headline** (900, 1.56rem, 1.15): section titles and, at 720px and up, the memo's step title (1.3rem on phones so it fits beside the photo).
 - **Title** (900, 1.25rem): door note and help-card titles.
-- **Quantity** (900, 3.2rem, line-height 1, tabular): the one value a step hinges on (⅓, ½, ×2). Long values such as 10–15 drop to 2.3rem and never wrap.
+- **Quantity** (900, 3.2rem, line-height 1, tabular): the one value a step hinges on (⅓, ½). Long values such as 10–15 drop to 2.3rem and never wrap.
 - **Body** (500, 16px, 1.55): instructions and notes.
 - **Label** (800, 0.92rem): progress lines, part headers, captions.
 
 ### Named Rules
-**The One Number Rule.** Each step has at most one poster-size quantity, set as a true fraction or symbol (⅓, ½, ×2, 40°C), never spelled out.
+**The One Number Rule.** Each step has at most one poster-size quantity, set as a true fraction or symbol (⅓, ½), never spelled out.
 
 **The No Kicker Rule.** No small label sits above a heading. Progress lives in the sticker sheet card; the step number lives in the memo's sticker slot.
 
 ## Layout
 
-A single 600px column on phones with 16px gutters: header, sticker sheet card (7 × 2 slots plus a part/progress line), door note when it applies, the current memo, an "Up next" line, then the open list of all 14 steps, help, Meet Bagel and the thank-you. From 980px the column widens to 1040px and the step list moves into a 360px sticky side column beside the memo. Inside a memo the photo takes 42% of the width beside the title on phones (230px from 720px, with the instructions moving beside the photo). The memo's action bar is sticky to the bottom of the viewport so Done is always in thumb reach.
+A single 600px column on phones with 16px gutters: header, sticker sheet card (13 slots on a 7-wide grid plus a part/progress line), door note when it applies, the current memo, an "Up next" line, then the open list of all 13 steps, help, Meet Bagel and the thank-you. From 980px the column widens to 1040px and the step list moves into a 360px sticky side column beside the memo. Inside a memo the photo takes 42% of the width beside the title on phones (230px from 720px, with the instructions moving beside the photo). The memo's action bar is sticky to the bottom of the viewport so Done is always in thumb reach.
 
 Spacing runs on small steps (6, 8, 12, 16, 24, 32px): tight inside a memo, 24 to 32px between major blocks.
 
@@ -166,7 +166,7 @@ Soft paper lift. Sheets and memos float on one ambient shadow; stickers carry th
 
 ## Shapes
 
-Everything is rounded: photos 14px, notes 18px, cards 20px, the memo 22px, buttons and chips fully pill-shaped. The memo's top edge is a pink binding strip punched with holes. Each sticker is die-cut in the shape of its step's icon (Phosphor Icons, fill weight, MIT): house, steaming bowl, jar, pot, fish, shrimp (krill), water drop, snowflake (bold weight, since the fill one is a disc), food bowl, water drop, poop, yarn, cookie and cat. The water drops are the bare outer shape, with no shine. No icon set has a poop, so it is hand-drawn to match: three stacked rounded tiers and a curled tip. Stickers whose real colour matters break the colour cycle: the shrimp is Sticker Pink, water and snow are Water Blue (#5ab2f0, soft #d2eaff), the poop is Poop Brown (#a9744f, soft #ecd5c3), and Bagel's cat is Stone Grey (#a7a1a8, soft #ebe8ec). The number always sits fully inside the sticker: two-digit numbers are set smaller, and shapes that are widest low down (house, drops, poop) carry it lower. Layers, outside in: a white rim, a coloured outline following the icon's edge, the icon's body in the soft tint of that colour, and the step number in Plum Ink with a white halo. Each sticker sits at a slight tilt.
+Everything is rounded: photos 14px, notes 18px, cards 20px, the memo 22px, buttons and chips fully pill-shaped. The memo's top edge is a pink binding strip punched with holes. Each sticker is die-cut in the shape of its step's icon (Phosphor Icons, fill weight, MIT): house, steaming bowl, jar, fish, shrimp (krill), water drop, snowflake (bold weight, since the fill one is a disc), food bowl, water drop, poop, yarn, cookie and cat. The water drops are the bare outer shape, with no shine. No icon set has a poop, so it is hand-drawn to match: three stacked rounded tiers and a curled tip. Stickers whose real colour matters break the colour cycle: the shrimp is Sticker Pink, water and snow are Water Blue (#5ab2f0, soft #d2eaff), the poop is Poop Brown (#a9744f, soft #ecd5c3), and Bagel's cat is Stone Grey (#a7a1a8, soft #ebe8ec). The number always sits fully inside the sticker: two-digit numbers are set smaller, and shapes that are widest low down (house, drops, poop) carry it lower. Layers, outside in: a white rim, a coloured outline following the icon's edge, the icon's body in the soft tint of that colour, and the step number in Plum Ink with a white halo. Each sticker sits at a slight tilt.
 
 ## Components
 
@@ -178,7 +178,7 @@ Everything is rounded: photos 14px, notes 18px, cards 20px, the memo 22px, butto
 - **Hold to start a new visit:** quiet button where a Raspberry fill sweeps left to right over 1s while held and snaps back in 200ms on release.
 
 ### Sticker sheet (signature)
-Fourteen round slots in a 7 × 2 grid inside a white card. Empty is a dashed Petal Line ring with the number; the current step has a solid Sticker Pink ring; done shows that step's icon-shaped sticker with its number still on top. Use one icon family only (Phosphor), so every sticker shares a line weight. Every slot is a button that opens its step.
+Thirteen round slots in a 7-wide grid inside a white card. Empty is a dashed Petal Line ring with the number; the current step has a solid Sticker Pink ring; done shows that step's icon-shaped sticker with its number still on top. Use one icon family only (Phosphor), so every sticker shares a line weight. Every slot is a button that opens its step.
 
 ### Memo
 A white card with a binding strip: photo with a zoom badge, step title, the dashed sticker slot holding the step number, the quantity, instructions, dashed-divider notes, and the sticky action bar. On Done the sticker pops in with a slight overshoot (300ms) on both the memo and the sheet, then the next memo slides up 8px into place (220ms). Reduced motion swaps instantly.

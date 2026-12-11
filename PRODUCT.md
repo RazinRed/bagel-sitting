@@ -17,13 +17,13 @@ A guide written for one specific cat and one specific flat: every step names the
 
 ## Operating Context
 - Phone in one hand, often mid-task; glances between steps rather than reading continuously.
-- Order matters: the visit runs door → bowl → fridge → kettle → food → krill oil → water → lid → serve → fountain → litter → play → treat → leave.
+- Order matters: the visit runs door → bowl → fridge → food → krill oil → water → lid → serve → fountain → litter → play → treat → leave.
 - Problems are reported in the owners' group chat; there is no in-page messaging.
 - Progress is kept per device in the browser (localStorage key `bagel-visit-v5`), and the sitter starts a new visit by clearing it.
 
 ## Capabilities and Constraints
 - Single static file (`index.html`) plus `images/`, hosted on GitHub Pages. No build step, no backend.
-- Content is factual and owner-written: quantities (⅓ can, ½ pump, about 40°C), products (Kit Cat Tuna & Chicken Hearts, Absolute Holistic krill oil with the red "Hip & Joint" label, Inaba Ciao Churu, Petkit Fresh Element Solo), locations and the kettle's 功能 / 取消 button. These must not be changed or invented.
+- Content is factual and owner-written: quantities (⅓ can, ½ pump, a bit of room-temperature water, no heating), products (Kit Cat Tuna & Chicken Hearts (or the red-label cans), Absolute Holistic krill oil with the red "Hip & Joint" label, Inaba Ciao Churu, Petkit Fresh Element Solo), and locations. These must not be changed or invented.
 - The repo and site are public, so the photos of the home are visible to anyone with the link.
 
 ## Brand Commitments
