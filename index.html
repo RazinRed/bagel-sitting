@@ -291,7 +291,7 @@ dialog .btn{height:44px;font-size:1rem}
     <ul class="facts"><li>Silver tabby</li><li>Girl</li><li>Shy with new people</li><li>Hides sometimes (normal!)</li></ul>
   </section>
 
-  <div class="treat-note" id="thanks"><b>A little thank you for you:</b> please help yourself to the <b>Coke Zero</b> and <b>Yakult</b> in the fridge.</div>
+  <div class="treat-note" id="thanks"><b>A little thank you for you:</b> please help yourself to the <b>Coke Zero</b> in the fridge.</div>
   <footer><p class="sig">Thank you!</p><p>Bagel says meow (probably).</p></footer>
 </div>
 
@@ -438,7 +438,7 @@ dialog .btn{height:44px;font-size:1rem}
     $('thanks').hidden=view<0;
     if(view<0){ // all done
       $('door').innerHTML='';$('part').innerHTML='<span>Visit complete</span><span>'+N+' of '+N+'</span>';$('next').innerHTML='';
-      memo.innerHTML='<div class="finish">'+REWARD+'<h2>All done, great job!</h2><p>Every sticker is on the sheet. Bagel says thank you (probably meow).</p><div class="treat-note"><b>A little thank you for you:</b> please help yourself to the <b>Coke Zero</b> and <b>Yakult</b> in the fridge.</div>'+holdBtn()+'</div>';
+      memo.innerHTML='<div class="finish">'+REWARD+'<h2>All done, great job!</h2><p>Every sticker is on the sheet. Bagel says thank you (probably meow).</p><div class="treat-note"><b>A little thank you for you:</b> please help yourself to the <b>Coke Zero</b> in the fridge.</div>'+holdBtn()+'</div>';
       return;
     }
     var s=STEPS[view],d=done[s.id];
